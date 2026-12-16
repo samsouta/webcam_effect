@@ -10,12 +10,12 @@ from .pipeline import Pipeline
 
 def run_camera(index=0, width=1280, height=720, fps=30, frames=0,
                preview=True, effect="none", *, capture_factory=cv2.VideoCapture,
-               clock=perf_counter):
+               clock=perf_counter, pipeline=None):
     if index < 0 or min(width, height, fps) <= 0 or frames < 0:
         raise ValueError("Invalid camera settings")
     if not preview and frames == 0:
         raise ValueError("Headless capture requires a finite frame count")
-    pipeline = Pipeline(effect)
+    pipeline = Pipeline(effect) if pipeline is None else pipeline
     capture = capture_factory(index)
     latencies, capture_times = [], []
     count = 0
