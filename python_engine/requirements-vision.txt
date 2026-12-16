@@ -1,0 +1,2 @@
+# Optional MediaPipe Tasks runtime (Python 3.10–3.12 recommended).
+mediapipe>=0.10.21,<0.11

@@ -10,6 +10,10 @@ class TrackingResult:
     eyes: tuple[tuple[float, float], ...] = ()
     body: tuple[tuple[float, float], ...] = ()
     hands: tuple[tuple[float, float], ...] = ()
+    hand_groups: tuple[tuple[tuple[float, float], ...], ...] = ()
+    # Scores are model estimates, not calibrated probabilities.
+    eye_blink: tuple[float, float] | None = None
+    body_visibility: tuple[float, ...] = ()
 
 
 class Tracker(Protocol):
