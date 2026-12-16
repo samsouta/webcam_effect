@@ -1,0 +1,630 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		031DDC56CDF765746431F961 /* ChawEffects in Frameworks */ = {isa = PBXBuildFile; productRef = 959BA7F2B024FFFBEE2ADFDC /* ChawEffects */; };
+		069D6FE4022E46EC8721B325 /* ChawIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8748301DE6D790C8C2F4DF1A /* ChawIdentity.swift */; };
+		0CB3806D5D18B43850C4902C /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A55453F2C2908803125DA0 /* CameraView.swift */; };
+		26B023DEB32C0F9A64D627C0 /* CameraExtension.systemextension in Embed System Extensions */ = {isa = PBXBuildFile; fileRef = 6CC416635341CF49E62D5AF8 /* CameraExtension.systemextension */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		2B60C5BC6D3A2C7106D0EB23 /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A55453F2C2908803125DA0 /* CameraView.swift */; };
+		61771BC966FFF62E08A4AD1E /* ChawIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8748301DE6D790C8C2F4DF1A /* ChawIdentity.swift */; };
+		8C2EB95894CBC0E6ECF9725B /* ZoomBridge.m in Sources */ = {isa = PBXBuildFile; fileRef = C9211A71EDCFA6A6B045176B /* ZoomBridge.m */; };
+		9F9755B4B24A6C897EC1DB95 /* VirtualCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DEA8EA06311DD17B3DC977E /* VirtualCamera.swift */; };
+		B05CD2264F7583589812BE76 /* ZoomMeeting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BB422ECD33D63A67BA3BBD6 /* ZoomMeeting.swift */; };
+		B0DC3DDE307A12E92A3A3095 /* ChawIdentity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8748301DE6D790C8C2F4DF1A /* ChawIdentity.swift */; };
+		B0F0B16FBA128D2E3A23CE59 /* ChawEffects in Frameworks */ = {isa = PBXBuildFile; productRef = EB109FAAD02DCDDC42846608 /* ChawEffects */; };
+		BA350A19805BAAE43F12A66D /* CameraModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E563E7BC08C023D018D7CE4 /* CameraModel.swift */; };
+		BBCDC4F329DB60088A0F0D99 /* ChawEffects in Frameworks */ = {isa = PBXBuildFile; productRef = A0838AC32E81046C8A137F78 /* ChawEffects */; };
+		BD88BFCF12BB55327E927B48 /* CameraModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E563E7BC08C023D018D7CE4 /* CameraModel.swift */; };
+		BDAE9D5AD01153AF65F43CB3 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2CF5C7BD8039173C4D05BEF /* main.swift */; };
+		DD588F1B0B4FD61FB34DE3B6 /* ChawMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5795A31DA135299EE504B891 /* ChawMacApp.swift */; };
+		EBCF3DEE605F04C4AC2BB9FA /* ChawPhoneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A50E8D5751DFB3806DD832A /* ChawPhoneApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6DD06B6F01AF407B2CC0363B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A2974759B3F541EF80059848 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1C10F692CEB8DFE484E243D5;
+			remoteInfo = CameraExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7422477AC8109D929B73DAB5 /* Embed System Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(SYSTEM_EXTENSIONS_FOLDER_PATH)";
+			dstSubfolderSpec = 16;
+			files = (
+				26B023DEB32C0F9A64D627C0 /* CameraExtension.systemextension in Embed System Extensions */,
+			);
+			name = "Embed System Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0DEA8EA06311DD17B3DC977E /* VirtualCamera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VirtualCamera.swift; sourceTree = "<group>"; };
+		2D84AE37FB49FDCA124D7E6B /* ZoomBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ZoomBridge.h; sourceTree = "<group>"; };
+		45290388680991E3DACA325D /* ChawiPhone.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; name = ChawiPhone.app; path = "Chaw Camera.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5795A31DA135299EE504B891 /* ChawMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChawMacApp.swift; sourceTree = "<group>"; };
+		5E563E7BC08C023D018D7CE4 /* CameraModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraModel.swift; sourceTree = "<group>"; };
+		6A50E8D5751DFB3806DD832A /* ChawPhoneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChawPhoneApp.swift; sourceTree = "<group>"; };
+		6CC416635341CF49E62D5AF8 /* CameraExtension.systemextension */ = {isa = PBXFileReference; explicitFileType = "wrapper.system-extension"; includeInIndex = 0; name = CameraExtension.systemextension; path = "org.chawcamera.mac.virtual-camera.systemextension"; sourceTree = BUILT_PRODUCTS_DIR; };
+		8748301DE6D790C8C2F4DF1A /* ChawIdentity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChawIdentity.swift; sourceTree = "<group>"; };
+		99F1147D4E29F8C5C548FE21 /* chaw-cam-effect */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "chaw-cam-effect"; path = .; sourceTree = SOURCE_ROOT; };
+		9BB422ECD33D63A67BA3BBD6 /* ZoomMeeting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZoomMeeting.swift; sourceTree = "<group>"; };
+		A02A28B4CD27913172018393 /* Chaw Camera.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Chaw Camera.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2CF5C7BD8039173C4D05BEF /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		A8A55453F2C2908803125DA0 /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		C9211A71EDCFA6A6B045176B /* ZoomBridge.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ZoomBridge.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1BE8CEA2843BC099B2DFA472 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				031DDC56CDF765746431F961 /* ChawEffects in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		99576795C3A86707F5ED5C5E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BBCDC4F329DB60088A0F0D99 /* ChawEffects in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BD191A1E17A78E6E186827D9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0F0B16FBA128D2E3A23CE59 /* ChawEffects in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		13718D3DEE62CD32B2432B98 = {
+			isa = PBXGroup;
+			children = (
+				208F335DE6580068CD9EF405 /* CameraExtension */,
+				1B04891BE6BAE5ACB0719205 /* iPhone */,
+				2239585A9AC0F9EB11966429 /* Mac */,
+				9EB2BCDDAE7FAB62D82DA019 /* Packages */,
+				4BBC88E7B71C141605E2C9AA /* Shared */,
+				B08B29AFB75FA22BA0EBCE5A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1B04891BE6BAE5ACB0719205 /* iPhone */ = {
+			isa = PBXGroup;
+			children = (
+				6A50E8D5751DFB3806DD832A /* ChawPhoneApp.swift */,
+				2D84AE37FB49FDCA124D7E6B /* ZoomBridge.h */,
+				C9211A71EDCFA6A6B045176B /* ZoomBridge.m */,
+				9BB422ECD33D63A67BA3BBD6 /* ZoomMeeting.swift */,
+			);
+			name = iPhone;
+			path = App/iPhone;
+			sourceTree = "<group>";
+		};
+		208F335DE6580068CD9EF405 /* CameraExtension */ = {
+			isa = PBXGroup;
+			children = (
+				A2CF5C7BD8039173C4D05BEF /* main.swift */,
+			);
+			path = CameraExtension;
+			sourceTree = "<group>";
+		};
+		2239585A9AC0F9EB11966429 /* Mac */ = {
+			isa = PBXGroup;
+			children = (
+				5795A31DA135299EE504B891 /* ChawMacApp.swift */,
+				0DEA8EA06311DD17B3DC977E /* VirtualCamera.swift */,
+			);
+			name = Mac;
+			path = App/Mac;
+			sourceTree = "<group>";
+		};
+		4BBC88E7B71C141605E2C9AA /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				5E563E7BC08C023D018D7CE4 /* CameraModel.swift */,
+				A8A55453F2C2908803125DA0 /* CameraView.swift */,
+				8748301DE6D790C8C2F4DF1A /* ChawIdentity.swift */,
+			);
+			name = Shared;
+			path = App/Shared;
+			sourceTree = "<group>";
+		};
+		9EB2BCDDAE7FAB62D82DA019 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				99F1147D4E29F8C5C548FE21 /* chaw-cam-effect */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		B08B29AFB75FA22BA0EBCE5A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6CC416635341CF49E62D5AF8 /* CameraExtension.systemextension */,
+				45290388680991E3DACA325D /* ChawiPhone.app */,
+				A02A28B4CD27913172018393 /* Chaw Camera.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1C10F692CEB8DFE484E243D5 /* CameraExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E22EB9321E9E6DC77A7B1BD3 /* Build configuration list for PBXNativeTarget "CameraExtension" */;
+			buildPhases = (
+				9753C6CE117271ED9CCE3731 /* Sources */,
+				1BE8CEA2843BC099B2DFA472 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CameraExtension;
+			packageProductDependencies = (
+				959BA7F2B024FFFBEE2ADFDC /* ChawEffects */,
+			);
+			productName = CameraExtension;
+			productReference = 6CC416635341CF49E62D5AF8 /* CameraExtension.systemextension */;
+			productType = "com.apple.product-type.system-extension";
+		};
+		A796CC7CB023D8F7B3082BA8 /* ChawiPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8CF0BD71126C113B0179C39D /* Build configuration list for PBXNativeTarget "ChawiPhone" */;
+			buildPhases = (
+				2C87733EF78422CC5643D575 /* Sources */,
+				BD191A1E17A78E6E186827D9 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChawiPhone;
+			packageProductDependencies = (
+				EB109FAAD02DCDDC42846608 /* ChawEffects */,
+			);
+			productName = ChawiPhone;
+			productReference = 45290388680991E3DACA325D /* ChawiPhone.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D872190F08B2429D953CBA1A /* ChawMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 02E2538E0F02BA40B6644B24 /* Build configuration list for PBXNativeTarget "ChawMac" */;
+			buildPhases = (
+				A9E7EC3EE0B7144A646A6082 /* Sources */,
+				99576795C3A86707F5ED5C5E /* Frameworks */,
+				7422477AC8109D929B73DAB5 /* Embed System Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				525100C6DA9F26DFFDB463FA /* PBXTargetDependency */,
+			);
+			name = ChawMac;
+			packageProductDependencies = (
+				A0838AC32E81046C8A137F78 /* ChawEffects */,
+			);
+			productName = ChawMac;
+			productReference = A02A28B4CD27913172018393 /* Chaw Camera.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A2974759B3F541EF80059848 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1C10F692CEB8DFE484E243D5 = {
+						ProvisioningStyle = Automatic;
+					};
+					A796CC7CB023D8F7B3082BA8 = {
+						ProvisioningStyle = Automatic;
+					};
+					D872190F08B2429D953CBA1A = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 777CB7E9189D66BBE568D402 /* Build configuration list for PBXProject "ChawCamera" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 13718D3DEE62CD32B2432B98;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5A3DEA2CCD828C5ED6F31206 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B08B29AFB75FA22BA0EBCE5A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D872190F08B2429D953CBA1A /* ChawMac */,
+				1C10F692CEB8DFE484E243D5 /* CameraExtension */,
+				A796CC7CB023D8F7B3082BA8 /* ChawiPhone */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2C87733EF78422CC5643D575 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA350A19805BAAE43F12A66D /* CameraModel.swift in Sources */,
+				2B60C5BC6D3A2C7106D0EB23 /* CameraView.swift in Sources */,
+				069D6FE4022E46EC8721B325 /* ChawIdentity.swift in Sources */,
+				EBCF3DEE605F04C4AC2BB9FA /* ChawPhoneApp.swift in Sources */,
+				8C2EB95894CBC0E6ECF9725B /* ZoomBridge.m in Sources */,
+				B05CD2264F7583589812BE76 /* ZoomMeeting.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9753C6CE117271ED9CCE3731 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0DC3DDE307A12E92A3A3095 /* ChawIdentity.swift in Sources */,
+				BDAE9D5AD01153AF65F43CB3 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A9E7EC3EE0B7144A646A6082 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD88BFCF12BB55327E927B48 /* CameraModel.swift in Sources */,
+				0CB3806D5D18B43850C4902C /* CameraView.swift in Sources */,
+				61771BC966FFF62E08A4AD1E /* ChawIdentity.swift in Sources */,
+				DD588F1B0B4FD61FB34DE3B6 /* ChawMacApp.swift in Sources */,
+				9F9755B4B24A6C897EC1DB95 /* VirtualCamera.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		525100C6DA9F26DFFDB463FA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1C10F692CEB8DFE484E243D5 /* CameraExtension */;
+			targetProxy = 6DD06B6F01AF407B2CC0363B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1421363C2A9D20401235A660 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = CameraExtension/CameraExtension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CameraExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.chawcamera.mac.virtual-camera";
+				PRODUCT_NAME = "org.chawcamera.mac.virtual-camera";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		2DD682C739DF919A093E0F28 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Mac/ChawMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 6BUR74XW83;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Chaw Camera";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.video";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Chaw Camera applies the Itachi effect to your live camera preview.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.chawcamera.mac;
+				PRODUCT_NAME = "Chaw Camera";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		638D1A894C9D755635D9A2B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/iPhone/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.chawcamera.iphone;
+				PRODUCT_NAME = "Chaw Camera";
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = App/iPhone/ZoomBridge.h;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		98BF7A21F7D10C8505165ECC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/iPhone/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.chawcamera.iphone;
+				PRODUCT_NAME = "Chaw Camera";
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = App/iPhone/ZoomBridge.h;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		9BEBE406F33CF4F7036E09CE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Mac/ChawMac.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = 6BUR74XW83;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Chaw Camera";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.video";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Chaw Camera applies the Itachi effect to your live camera preview.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.chawcamera.mac;
+				PRODUCT_NAME = "Chaw Camera";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		A448CB4020EC690D621D526D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BBEEDDECA1AF0E4F1FCF1F59 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = CameraExtension/CameraExtension.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CameraExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.chawcamera.mac.virtual-camera";
+				PRODUCT_NAME = "org.chawcamera.mac.virtual-camera";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		DF9BE78DEE9FDBB61FC4355D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		02E2538E0F02BA40B6644B24 /* Build configuration list for PBXNativeTarget "ChawMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9BEBE406F33CF4F7036E09CE /* Debug */,
+				2DD682C739DF919A093E0F28 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		777CB7E9189D66BBE568D402 /* Build configuration list for PBXProject "ChawCamera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DF9BE78DEE9FDBB61FC4355D /* Debug */,
+				A448CB4020EC690D621D526D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8CF0BD71126C113B0179C39D /* Build configuration list for PBXNativeTarget "ChawiPhone" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				638D1A894C9D755635D9A2B6 /* Debug */,
+				98BF7A21F7D10C8505165ECC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E22EB9321E9E6DC77A7B1BD3 /* Build configuration list for PBXNativeTarget "CameraExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BBEEDDECA1AF0E4F1FCF1F59 /* Debug */,
+				1421363C2A9D20401235A660 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		5A3DEA2CCD828C5ED6F31206 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		959BA7F2B024FFFBEE2ADFDC /* ChawEffects */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ChawEffects;
+		};
+		A0838AC32E81046C8A137F78 /* ChawEffects */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ChawEffects;
+		};
+		EB109FAAD02DCDDC42846608 /* ChawEffects */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ChawEffects;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A2974759B3F541EF80059848 /* Project object */;
+}

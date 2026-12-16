@@ -1,0 +1,19 @@
+include:
+  - project.yml
+targets:
+  ChawiPhone:
+    sources:
+      - path: App/iPhone/Vendor/MobileRTCResources.bundle
+        type: file
+        buildPhase: resources
+    settings:
+      ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES: YES
+      ENABLE_BITCODE: NO
+      OTHER_LDFLAGS: "$(inherited) -ObjC"
+    dependencies:
+      - framework: App/iPhone/Vendor/MobileRTC.xcframework
+        embed: true
+        codeSign: true
+      - framework: App/iPhone/Vendor/zoomcml.xcframework
+        embed: true
+        codeSign: true

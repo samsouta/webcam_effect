@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key><string>Chaw Camera</string>
+    <key>CFBundleName</key><string>Chaw Camera</string>
+    <key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>$(MARKETING_VERSION)</string>
+    <key>CFBundleVersion</key><string>$(CURRENT_PROJECT_VERSION)</string>
+    <key>NSCameraUsageDescription</key><string>Chaw Camera applies the Itachi effect to video you choose to share.</string>
+    <key>NSMicrophoneUsageDescription</key><string>Chaw Camera can connect your microphone to a Zoom meeting.</string>
+    <key>NSBluetoothAlwaysUsageDescription</key><string>Zoom can route meeting audio through your Bluetooth headset.</string>
+    <key>NSPhotoLibraryUsageDescription</key><string>Zoom can access photos you choose to share.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key><string>Zoom can save images you explicitly choose to keep.</string>
+    <key>CFBundleURLTypes</key>
+    <array><dict><key>CFBundleURLName</key><string>org.chawcamera.iphone.zoom</string>
+    <key>CFBundleURLSchemes</key><array><string>chawcamera</string></array>
+    </dict></array>
+    <key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+    <key>UILaunchScreen</key><dict/>
+</dict>
+</plist>

@@ -1,0 +1,79 @@
+name: ChawCamera
+options:
+  minimumXcodeGenVersion: 2.42.0
+  deploymentTarget:
+    macOS: "15.0"
+    iOS: "17.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+packages:
+  ChawEffects:
+    path: .
+targets:
+  ChawMac:
+    type: application
+    platform: macOS
+    sources:
+      - App/Shared
+      - path: App/Mac
+        excludes: ["*.entitlements"]
+    dependencies:
+      - package: ChawEffects
+      - target: CameraExtension
+        embed: true
+        codeSign: true
+    settings:
+      PRODUCT_NAME: Chaw Camera
+      PRODUCT_BUNDLE_IDENTIFIER: org.chawcamera.mac
+      CODE_SIGN_ENTITLEMENTS: App/Mac/ChawMac.entitlements
+      ENABLE_HARDENED_RUNTIME: YES
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_KEY_CFBundleDisplayName: Chaw Camera
+      INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.video
+      INFOPLIST_KEY_NSCameraUsageDescription: Chaw Camera applies the Itachi effect to your live camera preview.
+  CameraExtension:
+    type: system-extension
+    platform: macOS
+    sources:
+      - path: CameraExtension
+        excludes: ["*.entitlements", "Info.plist"]
+      - App/Shared/ChawIdentity.swift
+    dependencies:
+      - package: ChawEffects
+    settings:
+      PRODUCT_NAME: org.chawcamera.mac.virtual-camera
+      PRODUCT_BUNDLE_IDENTIFIER: org.chawcamera.mac.virtual-camera
+      CODE_SIGN_ENTITLEMENTS: CameraExtension/CameraExtension.entitlements
+      ENABLE_HARDENED_RUNTIME: YES
+      INFOPLIST_FILE: CameraExtension/Info.plist
+      GENERATE_INFOPLIST_FILE: NO
+      SKIP_INSTALL: YES
+  ChawiPhone:
+    type: application
+    platform: iOS
+    sources:
+      - App/Shared
+      - path: App/iPhone
+        excludes: ["Vendor", "Info.plist"]
+    dependencies:
+      - package: ChawEffects
+    settings:
+      PRODUCT_NAME: Chaw Camera
+      PRODUCT_BUNDLE_IDENTIFIER: org.chawcamera.iphone
+      TARGETED_DEVICE_FAMILY: "1"
+      INFOPLIST_FILE: App/iPhone/Info.plist
+      GENERATE_INFOPLIST_FILE: NO
+      SWIFT_OBJC_BRIDGING_HEADER: App/iPhone/ZoomBridge.h
+schemes:
+  ChawMac:
+    build:
+      targets:
+        ChawMac: all
+  ChawiPhone:
+    build:
+      targets:
+        ChawiPhone: all

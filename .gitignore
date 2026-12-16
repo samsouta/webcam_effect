@@ -1,0 +1,9 @@
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.mobileprovision
+*.p12
+Local.xcconfig
+App/iPhone/Vendor/
+ZoomAuth/.env
